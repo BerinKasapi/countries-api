@@ -1,0 +1,50 @@
+[
+  {
+    "id": "d4e6d93e-da83-4526-b28e-f212ad5ec35b",
+    "timestamp": "2026-05-27T19:56:42.535Z",
+    "apiKey": "fb942ced-fc87-4c67-96ba-dae747c77e52",
+    "keyName": "Berin Kasapi",
+    "method": "GET",
+    "path": "/api/countries",
+    "query": "?page=1&limit=5&sort=population&region=Europe&search=kosovo",
+    "statusCode": 200,
+    "latencyMs": 1,
+    "cached": false
+  },
+  {
+    "id": "fecaefca-6e83-4017-8ddc-d42ca22af0d9",
+    "timestamp": "2026-05-27T19:56:35.508Z",
+    "apiKey": "fb942ced-fc87-4c67-96ba-dae747c77e52",
+    "keyName": "Berin Kasapi",
+    "method": "GET",
+    "path": "/api/countries",
+    "query": "?page=3&limit=5&sort=population&region=Europe&search=kosovo",
+    "statusCode": 200,
+    "latencyMs": 0,
+    "cached": false
+  },
+  {
+    "id": "08b8ccf0-f7d7-4b8e-8688-37c0fd6d068b",
+    "timestamp": "2026-05-27T19:55:40.851Z",
+    "apiKey": "fb942ced-fc87-4c67-96ba-dae747c77e52",
+    "keyName": "Berin Kasapi",
+    "method": "GET",
+    "path": "/api/countries",
+    "query": "?page=3&limit=5&sort=population&search=germany",
+    "statusCode": 200,
+    "latencyMs": 0,
+    "cached": false
+  },
+  {
+    "id": "acfa4c52-48ab-43f6-b229-ce0f7e75bc0e",
+    "timestamp": "2026-05-27T19:54:35.676Z",
+    "apiKey": "fb942ced-fc87-4c67-96ba-dae747c77e52",
+    "keyName": "Berin Kasapi",
+    "method": "GET",
+    "path": "/api/countries",
+    "query": "?page=1&limit=5&sort=name&search=germany",
+    "statusCode": 200,
+    "latencyMs": 0,
+    "cached": false
+  }
+]
